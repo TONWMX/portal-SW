@@ -65,7 +65,7 @@ function shell(active) {
   const sess = getSess() || {};
   const nav = sess.role === "teacher"
     ? [["teacher", "teacher.html", "ภาพรวมรายห้อง"], ["school", "school.html", "ภาพรวมโรงเรียน"], ["leaderboard", "leaderboard.html", "อันดับนักเรียน"], ["grade-predict", "grade-predict.html", "ทำนายเกรด ม.6"], ["saveroom", "save-room.html", "บันทึกภาพ"]]
-    : [["student", "student.html", "ผลการเรียนของฉัน"], ["predict", "predict.html", "ทำนายแผนการเรียน"], ["grade-predict", "grade-predict.html", "ทำนายเกรด ม.6"], ["save", "save-image.html", "บันทึกภาพ"], ["pw", "change-password.html", "เปลี่ยนรหัสผ่าน"]];
+    : [["student", "student.html", "ผลการเรียนของฉัน"], ["grade-predict", "grade-predict.html", "ทำนายเกรด ม.6"], ["save", "save-image.html", "บันทึกภาพ"], ["pw", "change-password.html", "เปลี่ยนรหัสผ่าน"]];
   document.getElementById("root").innerHTML = `
   <header class="top">
     <button class="burger" id="burger" aria-label="เมนู">☰</button>
